@@ -8,17 +8,17 @@
     <style>
         :root {
     --bg-light: #FFFFFF;
-    --bg-secondary: #F8F9FA;
+    --bg-secondary: #F9F9FA;
     --card-bg: #FFFFFF;
     --border: #E5E7EB;
-    --primary: #FE5E00; /* Bookaway Orange */
-    --primary-hover: #E05300;
-    --primary-glow: rgba(254, 94, 0, 0.15);
-    --text-main: #1F2937;
-    --text-muted: #6B7280;
+    --primary: #FD5861;
+    --primary-hover: #E04E56;
+    --primary-glow: rgba(253, 88, 97, 0.15);
+    --text-main: #1E1E29;
+    --text-muted: #5C5F73;
     --success: #10B981;
     --success-bg: #D1FAE5;
-    --font-heading: 'Outfit', sans-serif;
+    --font-heading: 'Inter', sans-serif;
     --font-body: 'Inter', sans-serif;
 }
 
@@ -64,7 +64,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 15px 40px;
-    background: #FFFFFF;
+    background: var(--bg-light);
     border-bottom: 1px solid var(--border);
     position: sticky;
     top: 0;
@@ -84,7 +84,7 @@ body {
 }
 
 .gradient-text {
-    background: linear-gradient(135deg, #111827, var(--primary));
+    background: linear-gradient(135deg, var(--text-main), var(--primary));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -132,7 +132,7 @@ h1 {
     font-size: 2.5rem;
     font-weight: 800;
     margin-bottom: 12px;
-    color: #111827;
+    color: var(--text-main);
     font-family: var(--font-heading);
     letter-spacing: -0.5px;
 }
@@ -153,7 +153,7 @@ h1 {
     display: flex;
     align-items: center;
     gap: 15px;
-    background: #F9FAFB;
+    background: var(--bg-secondary);
     border: 1px solid var(--border);
     padding: 16px 28px;
     border-radius: 12px;
@@ -164,7 +164,7 @@ h1 {
 }
 
 .quick-link:hover {
-    background: #FFFFFF;
+    background: var(--bg-light);
     border-color: var(--primary);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
@@ -182,7 +182,7 @@ h1 {
 .quick-link strong {
     font-size: 1rem;
     font-weight: 700;
-    color: #111827;
+    color: var(--text-main);
 }
 
 .quick-link span {
@@ -244,14 +244,14 @@ h1 {
 
 .content-body h1, .content-body h2, .content-body h3 {
     margin-top: 35px;
-    color: #111827;
+    color: var(--text-main);
     font-family: var(--font-heading);
 }
 
 .content-body h1 {
     font-size: 2.2rem;
     font-weight: 800;
-    border-bottom: 2px solid #F3F4F6;
+    border-bottom: 2px solid var(--border);
     padding-bottom: 10px;
     margin-bottom: 20px;
 }
@@ -269,7 +269,7 @@ h1 {
 }
 
 .content-body p, .content-body li {
-    color: #374151;
+    color: var(--text-main);
     font-size: 1.05rem;
     margin-bottom: 15px;
     line-height: 1.7;
@@ -285,17 +285,17 @@ h1 {
 }
 
 .content-body strong {
-    color: #111827;
+    color: var(--text-main);
     font-weight: 600;
 }
 
 .content-body em {
-    color: #4B5563;
+    color: var(--text-muted);
     font-style: italic;
 }
 
 .content-body code {
-    background-color: #F3F4F6;
+    background-color: var(--bg-secondary);
     color: #EF4444;
     padding: 2px 6px;
     border-radius: 4px;
@@ -349,163 +349,146 @@ h1 {
         
         <section class="tab-content" id="investigation">
             <div class="content-body">
-                <h2>Miggo Security: Professional Investigation Report</h2>
+                <h2>Miggo Security: In-Depth Product and Market Analysis</h2>
 
-<h3>1. Executive Summary & Value Proposition</h3>
+<h3>1. Executive Summary & Value Proposition:</h3>
 
-<p>Miggo Security is an innovative Application Detection and Response (ADR) platform focused on providing real-time runtime security for modern cloud-native applications. Founded in 2022 and headquartered in Tel Aviv, Israel, Miggo has successfully raised a total of $35M in funding, including a recent $17M Series A round in April 2025.</p>
+<p>Miggo Security is an innovative cybersecurity company specializing in Application Detection and Response (ADR) for runtime security. Founded in 2022, and headquartered in Tel Aviv, Israel, Miggo has raised a total of $35 million in funding as of 2026.</p>
 
-<p><strong>What Miggo Security Does:</strong></p>
-<p>Miggo offers an ADR platform that provides security teams with function-level runtime context to detect, respond to, and block threats directly at their origin within the application layer. This includes monitoring application activities at runtime, automatically blocking unpatched vulnerabilities, and offering visibility into vulnerability states to distinguish exploitable risks from false positives. Miggo also extends its protection to AI-driven applications, addressing AI-native attacks such as prompt injection and adversarial inputs.</p>
+<p><strong>What does "Miggo Security" do?</strong></p>
+<p>Miggo Security provides an Application Detection and Response (ADR) platform that focuses on protecting applications at runtime. The platform helps organizations see and secure AI and agentic threats, detect and respond to attacks in real-time, and gain full visibility into their live applications. Utilizing its patented DeepTracing™ technology, Miggo tracks application behavior, detects high-risk paths and policy deviations, and enforces runtime protection to block threats before exploitation.</p>
 
-<p><strong>Core Mission and Unique Value Proposition:</strong></p>
-<p>Miggo's core mission is to stop application breaches by addressing a critical "runtime blindspot" that existing security tools often miss. The company asserts that 80% of all cyber incidents occur at the application layer, yet many slip past traditional defenses due to a lack of visibility into actual application behavior.</p>
+<p><strong>What is their core mission and unique value proposition?</strong></p>
+<p>Miggo's core mission is to stop application breaches by addressing the critical blind spots in existing security tools that often miss threats at the application layer during runtime. Their unique value proposition lies in providing "in-application runtime context" to understand how applications <em>actually</em> operate in production. This allows them to map high-risk application flows, pinpoint weak spots, and offer real-time detection and response capabilities directly within the application layer. They aim to deliver execution-backed security with zero added complexity by leveraging existing production telemetry (e.g., from Grafana Cloud) to identify truly exploitable risks and provide immediate mitigation through capabilities like WAF Copilot. Miggo is also at the forefront of securing AI-driven applications and agents, recognizing that traditional security controls are insufficient for these dynamic environments.</p>
 
-<p>Miggo's unique value proposition lies in its "in-application runtime context" and proprietary DeepTracing™ technology. This allows them to:</p>
+<h3>2. Target Users & Personas:</h3>
+
+<p>Miggo Security primarily targets enterprise-level organizations with complex application environments, particularly those leveraging cloud-native architectures and AI/agentic technologies.</p>
+
+<p><strong>Key Users and Customer Segments:</strong></p>
 <ul>
-<li>Map how applications truly operate in runtime.</li>
-<li>Identify high-risk application flows and pinpoint weak spots.</li>
-<li>Provide real-time detection and response capabilities at the application layer, enabling automated blocking before exploitation.</li>
-<li>Empower security teams to move beyond mere alerts to actionable remediation, even deploying virtual patches with "WAF Copilot" to protect against AI-powered attackers in minutes.</li>
-<li>Bridge the gap between fast code delivery and rapid exploit times, especially in the era of AI-driven attacks.</li>
+<li><strong>Security Teams (CISOs, Security Analysts, Application Security Engineers):</strong> Responsible for threat detection, incident response, vulnerability management, and ensuring compliance.</li>
+<li><strong>Engineering Teams (Developers, DevOps, SREs):</strong> Need to understand application behavior in production, prioritize genuine vulnerabilities, and integrate security without hindering development velocity.</li>
+<li><strong>Application Owners & Platform Engineering Teams:</strong> Focus on the health, performance, and security of their applications and underlying platforms.</li>
 </ul>
+<p><strong>2 Key User Personas:</strong></p>
 
-<h3>2. Target Users & Personas</h3>
-
-<p>Miggo Security primarily targets mid-market and enterprise organizations running distributed, cloud-native applications, particularly those in Health Technology and Financial Services. Their solution is designed for security and engineering teams grappling with complex application architectures and the speed of modern development.</p>
-
-<p><strong>Persona 1: The DevSecOps Engineer (Alex)</strong></p>
+<p><strong>Persona 1: "The Proactive CISO" (Chief Information Security Officer)</strong></p>
 <ul>
-<li><strong>Background:</strong> Alex is a 32-year-old DevSecOps Engineer at a fast-growing FinTech company. He is responsible for integrating security practices into the entire software development lifecycle, from code to production. Alex is highly technical, deeply understands cloud-native environments (Kubernetes, microservices), and is proficient in scripting and automation.</li>
-<li><strong>Pain Points:</strong> Alex is constantly challenged by the speed of development, where new code is deployed multiple times a day. Traditional security tools often produce too many alerts, many of which are false positives, making it difficult to prioritize and remediate actual threats. He struggles with gaining deep visibility into how applications behave <em>in production</em> and linking vulnerabilities to real-time exploitable paths. His current tools often lack the context needed for rapid response, leading to friction between security and development teams. He's also concerned about emerging AI-native threats that his existing WAFs and EDRs might miss.</li>
-<li><strong>Goals:</strong> To ensure applications are secure in real-time without slowing down development cycles, reduce alert fatigue, quickly identify and mitigate critical vulnerabilities based on actual exploitability, and foster stronger collaboration with developers. He wants a solution that provides clear, actionable evidence for remediation.</li>
+<li><strong>Background:</strong> Alex is the CISO of a rapidly growing FinTech company. His organization relies heavily on cloud-native microservices and is beginning to integrate AI agents into customer-facing applications. Alex is under constant pressure to protect sensitive financial data and ensure compliance with stringent regulations.</li>
+<li><strong>Goals:</strong> Reduce the mean time to detect (MTTD) and mean time to respond (MTTR) for application-layer threats; gain comprehensive visibility into runtime application behavior, especially concerning AI components; prioritize actual exploitable vulnerabilities to optimize security team efforts; demonstrate robust security posture to auditors and stakeholders.</li>
+<li><strong>Pain Points:</strong> Overwhelmed by high volumes of alerts from traditional security tools, many of which are false positives; lack of deep context into how vulnerabilities manifest in live production environments; concern about the novel attack surface introduced by AI and agentic systems; difficulty in aligning security findings with development priorities.</li>
+<li><strong>How Miggo Helps:</strong> Miggo's ADR platform provides Alex with real-time, function-level runtime context, enabling his team to accurately distinguish real threats from noise. The AI-BOM and Agentic Detection features offer crucial visibility into AI-driven risks, helping his organization stay ahead of emerging threats. The evidence-backed prioritization helps his team focus on the vulnerabilities that truly matter, improving efficiency and reducing the risk of breaches.</li>
 </ul>
-
-<p><strong>Persona 2: The CISO / Head of Application Security (Sarah)</strong></p>
+<p><strong>Persona 2: "The DevOps-Minded Engineer"</strong></p>
 <ul>
-<li><strong>Background:</strong> Sarah is a 45-year-old CISO at a large Health Technology provider. She is responsible for the overall cybersecurity posture of the organization, managing security budgets, vendor relationships, and ensuring compliance with industry regulations. She has a strategic view of security challenges and a strong understanding of business risk.</li>
-<li><strong>Pain Points:</strong> Sarah faces increasing pressure to protect the company's applications, which handle sensitive patient data, against sophisticated and rapidly evolving cyber threats, including those leveraging AI. She's aware of the "blind spot" in runtime application behavior that attackers exploit. Her existing security stack, while comprehensive, often lacks the precision and real-time response capabilities needed at the application layer, leading to potential breaches and compliance risks. She struggles with demonstrating the efficacy of security investments and getting clear, concise reports on actual exploitable risk rather than just theoretical vulnerabilities. She also needs to balance security stringent with operational efficiency and avoid hindering innovation.</li>
-<li><strong>Goals:</strong> To achieve comprehensive, real-time protection for critical applications, minimize the risk of application breaches, ensure regulatory compliance, reduce the time to detect and respond to attacks, gain strategic visibility into the true exploitability of vulnerabilities, and implement security solutions that seamlessly integrate into the existing infrastructure without causing business disruption.</li>
+<li><strong>Background:</strong> Maria is a Senior DevOps Engineer at a Health Technology company, responsible for deploying and maintaining critical patient-facing applications. Her team operates in a fast-paced environment, with frequent code deployments and a strong emphasis on automation.</li>
+<li><strong>Goals:</strong> Ensure application security without slowing down the CI/CD pipeline; quickly understand and resolve security issues that arise in production; avoid deploying and managing additional security agents that add operational overhead; collaborate effectively with the security team.</li>
+<li><strong>Pain Points:</strong> Traditional security scans (SAST/SCA) often produce numerous findings, many of which are not exploitable in runtime, leading to "vulnerability fatigue"; deploying and maintaining separate security agents can be complex and resource-intensive; communication breakdowns between security and development teams due to differing priorities and lack of shared context.</li>
+<li><strong>How Miggo Helps:</strong> Miggo integrates with existing observability tools like Grafana Cloud, meaning Maria doesn't need to deploy additional sensors, reducing operational complexity. The platform's ability to show <em>if</em> vulnerable code is actually being executed in runtime, and its correlation of vulnerabilities with traces and profiles, helps Maria's team prioritize and remediate only the most critical issues, bridging the dev-sec divide. Miggo's WAF Copilot offers immediate, automated mitigation, allowing her team to deploy virtual patches without disrupting services.</li>
 </ul>
+<h3>3. User Reviews & Pain Points:</h3>
 
-<h3>3. User Reviews & Pain Points</h3>
+<p>While specific end-user reviews (e.g., app store ratings) are not available, the available information highlights common industry pain points that Miggo aims to resolve, and implies certain challenges for the product itself, or the user's journey.</p>
 
-<p>Direct, detailed public user reviews outlining major complaints or friction points for Miggo Security are not extensively available in the provided search results. This could indicate a relatively new product in the market, a B2B focus where reviews are often private, or simply that comprehensive public user feedback has not yet been aggregated.</p>
-
-<p>However, based on the problem Miggo aims to solve and its positioning against traditional tools, several implicit pain points and challenges (what might be holding the product back) can be inferred:</p>
-
+<p><strong>Major Complaints, Friction Points, and User Reviews (Inferred from problem statements):</strong></p>
 <ul>
-<li><strong>Market Penetration and Awareness:</strong> Miggo's mindshare in the Application Security Tools category was 0.3% as of June 2026, which is considerably lower than established competitors like SonarQube (12.7%) and Checkmarx One (8.3%). This suggests that a major challenge for Miggo could be increasing awareness and demonstrating its unique value proposition to a broader audience, as security teams might already be invested in existing, albeit less specialized, tools.</li>
-<li><strong>"Another Security Tool" Fatigue:</strong> As Miggo's CEO Daniel Shechter acknowledged, organizations might question the need for "another protection system." Overcoming the perception of adding complexity to an already crowded security stack is a significant hurdle. Miggo needs to clearly articulate how it complements and enhances existing investments rather than merely duplicating functionality.</li>
-<li><strong>Integration Complexity (Perceived or Actual):</strong> While Miggo emphasizes seamless integration with existing tools (like Grafana Cloud), any new security solution introduces potential integration overhead. Organizations may be hesitant if they perceive a steep learning curve or significant effort required to deploy and operationalize Miggo within their specific environments.</li>
-<li><strong>Specialized Focus vs. Broad Coverage:</strong> Miggo focuses specifically on runtime application security and AI risks. While this is its strength, some organizations might prefer single, broader platforms that offer static analysis (SAST), dynamic analysis (DAST), and runtime protection in one suite. The search results explicitly state that Miggo is "not for static code analysis or deep SAST integration." This specialization, while effective, might be a perceived limitation for teams seeking a more all-encompassing solution from a single vendor.</li>
-<li><strong>Proof of ROI for Niche Solution:</strong> Demonstrating the clear Return on Investment (ROI) for a specialized ADR platform, particularly one addressing a "blindspot" that many organizations might not fully recognize until a breach occurs, can be challenging.</li>
+<li><strong>Blind Spots in Application Layer:</strong> A significant friction point is the inability of existing security tools to adequately monitor and protect the application layer during runtime. 80% of cyber incidents occur here, but traditional tools often lack the visibility into actual application behavior, allowing many attacks to slip through.</li>
+<li><strong>False Positives and Prioritization Challenges:</strong> Security teams are overwhelmed by a high volume of vulnerability alerts, many of which are false positives or not genuinely exploitable in a live environment. This "vulnerability fatigue" makes it difficult to prioritize remediation efforts and can lead to critical threats being overlooked.</li>
+<li><strong>Slow Remediation and Developer Friction:</strong> Traditional security processes can slow down development cycles, as patching dependencies or addressing vulnerabilities often requires developer intervention. Security findings can also lack the necessary context for developers to quickly understand and fix the root cause.</li>
+<li><strong>Emerging AI/Agentic Threats:</strong> The rise of AI-driven applications and agents introduces a new attack surface that behaves differently from traditional software, rendering static analysis and pre-deployment scans insufficient. Security teams struggle to monitor and protect these dynamic environments effectively.</li>
+<li><strong>Operational Overhead:</strong> Deploying and maintaining additional security agents or tools for runtime visibility can introduce significant operational complexity and "deployment tax" for engineering and operations teams.</li>
+<li><strong>Lack of Actionable Context:</strong> Security alerts often indicate <em>that</em> something happened, but not <em>how</em> it happened or <em>how to respond</em>, leaving security teams without the actionable intelligence needed for effective incident response.</li>
 </ul>
-
-<h3>4. Key Markets & Competitors</h3>
+<p><strong>What is holding the product back (inferred):</strong></p>
+<ul>
+<li><strong>Market Awareness and Mindshare:</strong> As of June 2026, Miggo Security holds a relatively small market mindshare (0.3%) in the Application Security Tools category, suggesting a need for increased brand awareness and market penetration.</li>
+<li><strong>Complexity of Enterprise Adoption:</strong> While Miggo aims for "zero added complexity", integrating a new ADR platform into complex enterprise environments, especially with existing security stacks, can still be a hurdle. The learning curve for new paradigms like "in-application runtime context" might require significant educational efforts.</li>
+<li><strong>Comparison with Established Players:</strong> Miggo competes with much larger and more established cybersecurity firms like Snyk, Wiz, and Palo Alto Networks. Overcoming the inertia of existing vendor relationships and demonstrating a clear, superior ROI can be challenging, particularly when a competitor like Nucleus Security is noted for "comprehensive feature set and customer support."</li>
+<li><strong>Pricing Perception:</strong> While Miggo's efficiency might justify a higher price, the initial investment compared to competitors could be a consideration for potential customers, especially given its current market mindshare.</li>
+</ul>
+<h3>4. Key Markets & Competitors:</h3>
 
 <p><strong>Main Geographic and Economic Markets:</strong></p>
-<p>Miggo Security operates primarily in the <strong>Cybersecurity</strong> sector, specifically focusing on <strong>Application Security (AppSec)</strong>, <strong>Threat Detection</strong>, <strong>DevSecOps</strong>, and <strong>Cloud Security</strong>.</p>
 <ul>
-<li><strong>Geographic Focus:</strong> Miggo is headquartered in <strong>Tel Aviv, Israel</strong>. Their market reach extends to organizations running distributed applications globally, particularly mid-market and enterprise teams.</li>
-<li><strong>Economic Markets:</strong> They serve industries with high-value applications and stringent security requirements, such as <strong>Health Technology</strong> and <strong>Financial Services</strong>. Their solutions are relevant for any organization leveraging cloud-native architectures, microservices, and Kubernetes environments.</li>
+<li><strong>Geographic Focus:</strong> Miggo Security is headquartered in Tel Aviv, Israel, and is actively expanding its presence in the U.S. and Europe.</li>
+<li><strong>Economic Markets/Industries:</strong></li>
+<ul>
+<li><strong>Cybersecurity & Application Security:</strong> Core market.</li>
+<li><strong>Health Technology:</strong> An explicitly mentioned served industry.</li>
+<li><strong>Financial Services:</strong> Another explicitly mentioned served industry.</li>
+<li><strong>DevSecOps & Cloud Security:</strong> Key areas where their platform provides value.</li>
+<li><strong>New Segments for Growth:</strong> Telcos, consultancies, and resellers are identified for future expansion.</li>
 </ul>
-
-<p><strong>Top 3 Competitors:</strong></p>
-<p>Based on the search results, Miggo's main competitors are Snyk, Wiz, and Palo Alto Networks.</p>
+</ul>
+<p><strong>Top 3 Competitors and their Strengths/Weaknesses (relative to Miggo's focus):</strong></p>
 
 <ol>
 <li><strong>Snyk</strong></li>
-</ol>
 <ul>
-<li><strong>Strengths:</strong> Snyk is a well-established "developer security platform" known for helping software teams find and fix vulnerabilities across the entire development lifecycle. It offers strong capabilities in static code analysis, open-source dependency scanning, container security, and cloud infrastructure security. Its developer-first approach and integration into CI/CD pipelines are significant advantages.</li>
-<li><strong>Weaknesses (relative to Miggo's focus):</strong> While comprehensive, Snyk's primary strength has historically been earlier in the development lifecycle (SAST, SCA, container scanning). It may not offer the same depth of real-time, in-application runtime context and active response at the application layer that Miggo provides, especially concerning active exploits and AI-driven attacks <em>in production</em>. Miggo specifically targets the "runtime blindspot" that Snyk and similar tools might not fully cover.</li>
+<li><strong>Strengths:</strong> A well-established developer security platform with broad capabilities across code, open-source dependencies, containers, and cloud infrastructure. Strong developer-first approach, integrating into CI/CD pipelines.</li>
+<li><strong>Weaknesses (relative to Miggo):</strong> While comprehensive, Snyk's primary focus is often on pre-production vulnerability scanning (SAST, SCA). It may not offer the same depth of "in-application runtime context" or real-time application behavior monitoring that Miggo specializes in, particularly for detecting and responding to active exploits in live environments.</li>
 </ul>
-
-<ol>
 <li><strong>Wiz</strong></li>
-</ol>
 <ul>
-<li><strong>Strengths:</strong> Wiz is a prominent "cloud security platform" that excels at identifying and removing critical risks across major cloud environments like AWS, Azure, GCP, and Kubernetes. It provides broad visibility into cloud infrastructure, configurations, and connectivity, allowing organizations to understand their cloud attack surface. Wiz is known for its agentless approach and ability to quickly scan and identify risks across multi-cloud environments.</li>
-<li><strong>Weaknesses (relative to Miggo's focus):</strong> Wiz primarily operates at the cloud infrastructure and configuration level (Cloud Native Application Protection Platform - CNAPP). While it provides a crucial layer of security, its focus is broader than the granular, in-application runtime behavior that Miggo monitors. Wiz might identify a misconfiguration that <em>could</em> lead to an exploit, but Miggo identifies and stops the actual exploit as it unfolds within the running application.</li>
+<li><strong>Strengths:</strong> A leading cloud security platform known for identifying and prioritizing critical risks across various cloud environments (AWS, Azure, GCP, Kubernetes). Excellent visibility into cloud infrastructure and configurations.</li>
+<li><strong>Weaknesses (relative to Miggo):</strong> Wiz excels at cloud posture management and identifying risks at the infrastructure layer. However, its primary focus is not on the deep, function-level <em>runtime behavior</em> within the application code itself, where Miggo's ADR platform operates. It might have less granular insight into how vulnerabilities are <em>actually exploitable</em> within a running application.</li>
 </ul>
-
-<ol>
 <li><strong>Palo Alto Networks</strong></li>
-</ol>
 <ul>
-<li><strong>Strengths:</strong> Palo Alto Networks is a "global leader in cloud-native cybersecurity platform protecting networks and endpoints." They offer a vast portfolio of security solutions, including next-generation firewalls, endpoint protection (EDR), cloud security (Prisma Cloud), and more. Their brand recognition, extensive product suite, and ability to offer integrated security across various layers are significant strengths.</li>
-<li><strong>Weaknesses (relative to Miggo's focus):</strong> While Palo Alto Networks has comprehensive cloud and endpoint security offerings, their EDR and WAF solutions, though powerful, might still have blind spots when it comes to the highly specific, function-level runtime context within an application that Miggo provides. Traditional WAFs, for instance, may not be designed to detect prompt injection or adversarial AI inputs without the deep context that Miggo's AI runtime security offers. Miggo's specialized ADR fills a gap that even broad platforms might not cover with the same precision at the application's runtime layer.</li>
+<li><strong>Strengths:</strong> A global cybersecurity giant offering a vast suite of products, including a cloud-native cybersecurity platform that protects networks and endpoints. Strong brand recognition, extensive threat intelligence, and broad market reach.</li>
+<li><strong>Weaknesses (relative to Miggo):</strong> While Palo Alto Networks offers comprehensive security, its offerings are very broad. Miggo's highly specialized focus on Application Detection and Response (ADR) at the runtime layer, especially with AI and agentic risks, provides a depth of analysis and real-time response that may not be matched by a generalist cloud-native security platform. Miggo's approach specifically addresses the "blindspot" in traditional tools.</li>
 </ul>
+</ol>
+<p><strong>Other Notable Competitors:</strong> Huntress, SecurityScorecard, Comodo Security, Corelight, CrowdStrike, Cybereason, Carbon Black, and Nucleus Security also operate in adjacent or overlapping cybersecurity domains, but Miggo differentiates itself through its dedicated focus on in-application runtime security and AI-driven threats.</p>
 
-<h3>5. Existing Design & Platform Analysis</h3>
+<h3>5. Existing Design & Platform Analysis:</h3>
 
 <p><strong>Platforms:</strong></p>
-<p>Miggo Security is primarily a <strong>web-based/cloud-native platform</strong>. It is deployed on <strong>AWS</strong> and designed to integrate with modern cloud-native architectures, including Kubernetes, microservices, and distributed applications. There is no indication of dedicated iOS, Android, or desktop applications for end-user interaction, as it is a B2B cybersecurity solution for security and engineering teams accessing a portal or dashboard. Their GitHub presence also highlights integrations with tools like Helm charts and Terraform, further emphasizing a cloud-native, developer-centric operational environment.</p>
-
-<p><strong>Design Language, Brand Aesthetic, Colors, and Typography:</strong></p>
-<p>While specific details like exact color hex codes or font names are not explicitly stated in the search results, the overall impression gleaned from their company descriptions and the mention of "motion graphics" suggests a <strong>modern, functional, and clean design aesthetic.</strong></p>
-
+<p>Miggo Security's offering is an enterprise-grade platform. It is primarily delivered as a <strong>web-based platform</strong> for security and engineering teams to monitor, detect, and respond to application threats.</p>
 <ul>
-<li><strong>Aesthetic:</strong> The brand likely employs a professional and sophisticated aesthetic, common in the cybersecurity industry. This would involve clear visual hierarchies and data visualization to convey complex security information effectively. The use of "motion graphics that visualize how their technology detects and stops threats in real time" points to a dynamic and engaging user interface, designed to make intricate processes understandable.</li>
-<li><strong>Colors:</strong> In B2B cybersecurity, a common color palette often includes variations of <strong>dark blues, greys, and blacks</strong>, perhaps accented with <strong>vibrant blues, greens, or oranges</strong> to highlight alerts, key data points, or interactive elements. This creates a sense of trust, seriousness, and urgency appropriate for security. Without direct information, it's reasonable to assume a professional, potentially darker theme to aid focus and reduce eye strain during prolonged monitoring.</li>
-<li><strong>Typography:</strong> The typography would likely be <strong>clean, sans-serif fonts</strong> that are highly legible for displaying technical data, logs, and analytical dashboards. The emphasis would be on clarity and readability, ensuring that security teams can quickly process critical information. Given the modern aesthetic, it would likely be a contemporary and versatile typeface.</li>
+<li><strong>Web:</strong> The core interface for the ADR platform. Their corporate website is <code>miggo.io</code>.</li>
+<li><strong>Integrations:</strong> It integrates with cloud marketplaces like AWS Marketplace and observability platforms such as Grafana Cloud, indicating an API-driven integration approach rather than end-user mobile or desktop applications.</li>
+<li><strong>Technology Stack:</strong> The detected technology stack includes Cloudflare (CDN), Google Workspace (Email), AWS (Hosting), Webflow (Website builder), Google Tag Manager (Analytics), and reb2b (Visitor tracking). This further confirms a web-centric presence.</li>
+<li><strong>No explicit mention of iOS, Android, or dedicated Desktop applications</strong> for the end-user interaction with the ADR platform itself, suggesting a focus on web console access for security and dev teams.</li>
 </ul>
+<p><strong>Existing Design Language, Brand Aesthetic, Colors, and Typography:</strong></p>
+<p>Based on the available search results, there is no explicit information detailing Miggo Security's specific design language, brand aesthetic, primary colors, or typography. As a B2B cybersecurity company, their aesthetic likely leans towards professionalism, clarity, and trustworthiness, often incorporating elements that convey security, speed, and intelligence. Given their focus on "deep tracing" and "runtime DNA," their visual identity might incorporate technical, data-driven, and analytical themes. Without direct access to their website or product interface, it is not possible to describe these elements precisely.</p>
 
-<h3>6. Potential Business Opportunities</h3>
+<p><em>Note: The provided hint about Bookaway's brand colors and typography (Coral Orange #FE5E00 and "DM Sans") is not applicable as "Miggo Security" has been confirmed as a distinct entity.</em></p>
 
-<p>To double its growth, Miggo Security could pursue several strategic avenues:</p>
+<h3>6. Potential Business Opportunities:</h3>
+
+<p>To double its growth, Miggo Security can pursue several strategic opportunities by leveraging its unique focus on runtime application security and AI threats:</p>
 
 <ol>
-<li><strong>Expand Industry Verticals:</strong> While strong in HealthTech and Financial Services, Miggo can target other highly regulated or high-value application industries such as:</li>
-</ol>
+<li><strong>Deepen AI Security Dominance and Specialization:</strong></li>
 <ul>
-<li><strong>E-commerce/Retail:</strong> High volume of transactions and sensitive customer data make runtime application security crucial.</li>
-<li><strong>Government/Defense Contractors:</strong> Stringent security requirements and the need to protect critical infrastructure.</li>
-<li><strong>Automotive (Connected Cars):</strong> Emerging area with significant application-layer risks in vehicle software and connected services.</li>
-<li><strong>Gaming:</strong> Protecting in-game economies, user accounts, and preventing cheating through application exploits.</li>
+<li><strong>Expand AI Agentic Threat Coverage:</strong> Continuously research and develop new capabilities for securing emerging AI agent architectures, large language model (LLM) integrations, and Model Context Protocol (MCP) toolchains. This includes advanced AI-BOM (Bill of Materials), runtime guardrails, and agentic detection/response. Position Miggo as the definitive leader in "AI Application Security."</li>
+<li><strong>AI-Driven Attack Path Simulation:</strong> Offer advanced simulation capabilities that use AI to predict novel attack paths and zero-day exploits, providing proactive intelligence to customers beyond reactive detection.</li>
 </ul>
-
-<ol>
-<li><strong>Enhanced AI-Native Security Offerings:</strong> Capitalize further on their focus on AI and agentic risks.</li>
-</ol>
+<li><strong>Enhance Developer-Centric Experience & Shift-Left with Runtime Context:</strong></li>
 <ul>
-<li><strong>Predictive AI Security:</strong> Develop capabilities to anticipate potential AI-driven attack vectors before they materialize, leveraging their "Application Runtime DNA" to model and simulate future threats.</li>
-<li><strong>AI for Incident Response Orchestration:</strong> Automate more aspects of incident response using AI, not just detection and blocking, but also recommending and initiating remediation workflows across integrated tools.</li>
-<li><strong>AI Model Integrity Monitoring:</strong> Beyond prompt injection, offer deep monitoring of AI model behavior for signs of tampering, adversarial retraining, or data poisoning.</li>
+<li><strong>Integrated DevSecOps Workflows:</strong> Build deeper, more seamless integrations with popular CI/CD pipelines (e.g., GitHub Actions, GitLab CI, Azure DevOps), IDEs, and developer-centric security tools. The goal is to "shift left" by providing runtime exploitability context earlier in the development lifecycle, allowing developers to prioritize and fix truly impactful issues before deployment.</li>
+<li><strong>Automated Remediation Playbooks:</strong> Expand beyond WAF Copilot's virtual patching to offer more sophisticated, automated remediation playbooks that can trigger specific actions within cloud environments or application frameworks based on detected runtime threats.</li>
 </ul>
-
-<ol>
-<li><strong>Strategic Partnerships & Integrations:</strong></li>
-</ol>
+<li><strong>Strategic Market Expansion and Partnerships:</strong></li>
 <ul>
-<li><strong>Expand Cloud Provider Integrations:</strong> While deployed on AWS, deepen integrations with Azure and GCP to capture a larger multi-cloud market share.</li>
-<li><strong>DevSecOps Toolchain Expansion:</strong> Forge tighter integrations with more CI/CD platforms, vulnerability management systems, and developer-centric security tools to provide runtime context earlier in the pipeline and streamline developer remediation workflows.</li>
-<li><strong>Managed Security Service Providers (MSSPs):</strong> Partner with MSSPs to offer Miggo's capabilities as part of their managed security services, expanding reach to organizations that prefer outsourced security.</li>
+<li><strong>Vertical-Specific Solutions:</strong> Develop and market specialized modules or compliance packs tailored for their target industries (Health Technology, Financial Services) to meet specific regulatory requirements (e.g., HIPAA, GDPR, PCI DSS, EU AI Act compliance features).</li>
+<li><strong>Managed Security Service Provider (MSSP) Partnerships:</strong> Scale rapidly by partnering with MSSPs to deliver Miggo's ADR capabilities as a managed service, reaching organizations that lack in-house expertise. This aligns with their planned expansion into consultancies and resellers.</li>
+<li><strong>Cloud Provider Alliances:</strong> Strengthen partnerships with major cloud providers (AWS, Azure, GCP) beyond marketplace listings, potentially offering native integrations or co-selling opportunities for their runtime security solutions.</li>
 </ul>
-
-<ol>
-<li><strong>Tiered Product Offerings & Freemium Model:</strong></li>
-</ol>
+<li><strong>Community Engagement & Thought Leadership:</strong></li>
 <ul>
-<li><strong>SMB/Developer Tier:</strong> Introduce a more accessible tier or a "developer edition" with limited features, potentially freemium, to allow smaller teams and individual developers to experience the value of runtime visibility. This could act as a pipeline for future enterprise sales.</li>
-<li><strong>"ADR Lite" for Specific Workloads:</strong> Offer a more focused product for specific critical applications or microservices, reducing the initial perceived complexity and cost for adoption.</li>
+<li><strong>Open-Source Contributions:</strong> Consider open-sourcing certain non-core components or tools, or actively contributing to relevant open-source security projects. This can build credibility, foster community trust, and potentially attract new talent and users, especially given that some alternatives are open-source (e.g., Jaeles).</li>
+<li><strong>Educational Programs:</strong> Launch comprehensive training and certification programs for security professionals and developers on runtime application security, ADR principles, and securing AI applications. This would establish Miggo as a thought leader and drive adoption of their methodology.</li>
 </ul>
-
-<ol>
-<li><strong>Educational Content & Thought Leadership:</strong></li>
-</ol>
+<li><strong>Product-Led Growth (PLG) Initiatives (with Enterprise Focus):</strong></li>
 <ul>
-<li><strong>Highlight "Runtime Blindspot":</strong> Invest heavily in content marketing, webinars, and industry reports that educate the market on the critical "runtime blindspot" and the unique dangers of application-layer attacks, especially with AI. This can help overcome "another security tool" fatigue by emphasizing a distinct problem.</li>
-<li><strong>Certifications/Training:</strong> Offer certifications or training programs for security and development professionals on "Application Detection and Response" best practices, positioning Miggo as a leader in this emerging domain.</li>
+<li><strong>"Freemium" Tier for Small Teams/Specific Use Cases:</strong> While enterprise-focused, a limited "freemium" or trial offering for specific use cases (e.g., securing a single microservice, AI agent monitoring) could attract smaller teams or act as a powerful lead generation tool for larger enterprise sales.</li>
+<li><strong>Interactive Demos and Sandboxes:</strong> Provide easily accessible, interactive product demos or sandbox environments where potential customers can experience Miggo's capabilities firsthand without extensive setup, showcasing the immediate value proposition.</li>
 </ul>
-
-<ol>
-<li><strong>Global Expansion and Local Presence:</strong></li>
 </ol>
-<ul>
-<li>Beyond their Israeli headquarters, establish stronger sales and support presences in key markets such as North America, Europe, and Asia-Pacific to cater to local compliance requirements and customer support needs.</li>
-</ul>
             </div>
         </section>
         
@@ -521,28 +504,21 @@ h1 {
 
 <ol>
 <li><strong>"Runtime DNA Mapper" (Proactive Application Attack Surface Management):</strong></li>
-</ol>
 <ul>
 <li><strong>Concept:</strong> This feature would leverage Miggo's DeepTracing™ technology to continuously and autonomously map the entire runtime architecture of an application, visualizing all services, functions, data flows, and dependencies in a dynamic, interactive graph. It would go beyond detecting vulnerabilities to proactively identifying and visualizing <em>potential attack paths</em> and unauthorized data flows <em>before</em> they are exploited. This creates a "digital twin" of the application's runtime security posture.</li>
 <li><strong>Innovation:</strong> Shifts Miggo from primarily reactive ADR to proactive <strong>Application Attack Surface Management (AASM)</strong> based on actual runtime behavior, a crucial differentiator from static/dynamic analysis or cloud infrastructure scanning. It directly addresses the "runtime blindspot" by <em>visualizing</em> the invisible.</li>
 </ul>
-
-<ol>
 <li><strong>"AI-Powered Autonomous Remediation Assistant":</strong></li>
-</ol>
 <ul>
 <li><strong>Concept:</strong> Building on the existing "WAF Copilot," this advanced AI-driven module would provide not just virtual patching but intelligent, context-aware remediation suggestions directly to developers and security teams. When a runtime threat or vulnerability is detected, the AI assistant would analyze the DeepTracing™ context, suggest specific code changes, configuration updates, or micro-segmentation policies, and even propose and/or deploy automated "fix-on-the-fly" virtual patches for broader application logic. For AI-native attacks, it could recommend model re-calibration or input sanitization logic.</li>
 <li><strong>Innovation:</strong> Moves beyond just "response" to highly intelligent, automated, and <em>actionable</em> remediation, significantly reducing Mean Time To Respond (MTTR) and bridging the gap between security alerts and developer action. It leverages AI not just for detection but for prescriptive defense.</li>
 </ul>
-
-<ol>
 <li><strong>"Miggo Connect: DevSecOps Collaboration Hub":</strong></li>
-</ol>
 <ul>
 <li><strong>Concept:</strong> A dedicated platform within Miggo that facilitates seamless, context-rich communication and workflow integration between security and development teams. When a runtime issue or potential attack path is identified, Miggo automatically generates a detailed report/ticket (e.g., in Jira, GitHub Issues) pre-populated with DeepTracing™ evidence, affected code snippets, visual attack path maps, and suggested remediation steps. Developers can interact directly with security findings within their familiar tools or a simplified Miggo interface, asking questions, providing updates, and marking resolutions.</li>
 <li><strong>Innovation:</strong> Focuses on the "people and process" aspect of DevSecOps, making security findings genuinely actionable and reducing the friction and "alert fatigue" common when security data lacks developer-centric context. It elevates Miggo beyond a pure security tool to a critical collaboration enabler.</li>
 </ul>
-
+</ol>
 <hr>
 
 <h2>Part 2: Chosen Feature & Justification</h2>
@@ -557,7 +533,6 @@ h1 {
 <li><strong>Data for Intelligence:</strong> Miggo's existing DeepTracing™ technology provides the fundamental telemetry needed to map runtime behavior at a granular level.</li>
 <li><strong>Prioritization Need:</strong> Security teams are overwhelmed with alerts; they need smarter ways to prioritize based on actual exploitability and potential impact.</li>
 </ol>
-
 <p><strong>Product Logic:</strong></p>
 <p>The "Runtime DNA Mapper" directly leverages Miggo's core strength – its ability to deeply understand application behavior at runtime (the "Application Runtime DNA"). Instead of just detecting threats <em>as they happen</em>, this feature proactively maps <em>all possible ways an attacker could exploit</em> weaknesses by traversing the application's actual runtime execution paths, data flows, and inter-service communications. It takes the implicit knowledge Miggo has and makes it explicit and visual. This shifts the paradigm from purely reactive (ADR) to predictive and proactive (AASM), giving security teams foresight into potential breaches rather than just response capabilities after the fact.</p>
 
@@ -565,16 +540,19 @@ h1 {
 
 <ul>
 <li><strong>For DevSecOps Engineer (Alex):</strong></li>
+<ul>
 <li><strong>Clarity:</strong> A clear, interactive visual map of his application's true runtime behavior, making it easier to understand complex distributed systems.</li>
 <li><strong>Prioritization:</strong> Ability to focus remediation efforts on vulnerabilities that are part of an actual, exploitable attack path, reducing "alert fatigue" from theoretical risks.</li>
 <li><strong>Collaboration:</strong> Provides a shared, objective view of the application's security posture for developers and security teams to discuss and improve.</li>
+</ul>
 <li><strong>For CISO / Head of Application Security (Sarah):</strong></li>
+<ul>
 <li><strong>Proactive Risk Reduction:</strong> Identifies potential attack paths before they are exploited, significantly reducing the likelihood of a breach.</li>
 <li><strong>Strategic Visibility:</strong> Gains a strategic, high-level understanding of the organization's entire application attack surface, not just individual vulnerabilities.</li>
 <li><strong>Demonstrable ROI:</strong> Offers clear metrics and visualizations to demonstrate proactive security improvements and the actual reduction of exploitable risk to the board and auditors.</li>
 <li><strong>Compliance:</strong> Helps ensure compliance by validating sensitive data flows and authorization boundaries against regulations.</li>
 </ul>
-
+</ul>
 <p><strong>Business Case:</strong></p>
 
 <ol>
@@ -584,7 +562,6 @@ h1 {
 <li><strong>Addressing "Another Tool" Fatigue:</strong> By providing a genuinely unique, proactive capability that complements existing tools (rather than duplicating functionality), it helps Miggo overcome the perception of being "just another security tool." It enables security teams to make <em>existing</em> security data (e.g., SAST findings) more actionable by showing their runtime exploitability.</li>
 <li><strong>Foundation for Future Growth:</strong> The rich, contextual data generated by the Runtime DNA Mapper forms a powerful foundation for future AI-driven features, such as predictive attack simulations, automated policy generation, and more intelligent remediation suggestions.</li>
 </ol>
-
 <hr>
 
 <h2>Part 3: Product Requirement Document (PRD)</h2>
@@ -618,7 +595,6 @@ h1 {
 <li><strong>CISOs / Heads of Application Security (Sarah):</strong> To obtain strategic oversight of their organization's application risk posture, demonstrate proactive security measures, and ensure compliance.</li>
 <li><strong>Cloud Architects & Software Architects:</strong> To validate their application's intended design against its actual runtime behavior and identify architectural weak points from a security perspective.</li>
 </ul>
-
 <hr>
 
 <h2>3. User Stories</h2>
@@ -632,7 +608,6 @@ h1 {
 <li><strong>As a DevSecOps Engineer,</strong> I want to <strong>receive alerts when a new, high-risk attack path is discovered or an existing one changes significantly,</strong> so I can quickly assess and address emerging threats.</li>
 <li><strong>As an Application Security Engineer,</strong> I want to <strong>filter the attack surface map by specific data types (e.g., PII, financial data) or compliance zones (e.g., GDPR, PCI-DSS),</strong> so I can focus on areas with the highest regulatory risk.</li>
 </ol>
-
 <hr>
 
 <h2>4. Functional Requirements & Specifications</h2>
@@ -641,57 +616,81 @@ h1 {
 
 <ul>
 <li><strong>FR1.1: Real-time Application Topology Graph:</strong></li>
+<ul>
 <li><strong>Spec:</strong> The system shall render an interactive, dynamic graph visualization of the entire application's runtime topology. This graph will include:</li>
+<ul>
 <li>Microservices/Functions as nodes.</li>
 <li>Inter-service communication (e.g., HTTP/S, gRPC, Kafka, queues, message buses) as directed edges.</li>
 <li>External dependencies (databases, caches, third-party APIs, cloud services like S3, SQS, etc.) as distinct nodes.</li>
 <li>Data flow directionality and associated data types (see FR1.6) on edges.</li>
 <li>Clear marking of entry points (e.g., API Gateway, load balancers, user-facing endpoints) and exit points (e.g., external API calls, S3 uploads).</li>
 <li>Nodes/edges should dynamically update based on observed runtime activity.</li>
+</ul>
+</ul>
 <li><strong>FR1.2: DeepTracing™ Integration for Comprehensive Path Discovery:</strong></li>
+<ul>
 <li><strong>Spec:</strong> Leverage Miggo's DeepTracing™ technology to automatically discover and map all observed and <em>potential</em> execution paths (based on code analysis combined with runtime observation), including:</li>
+<ul>
 <li>Full request tracing through multiple services and functions.</li>
 <li>Sensitive data propagation paths from ingress to egress.</li>
 <li>Authorization boundary crossings and privilege escalation paths.</li>
 <li>Internal function calls within a service (configurable granularity: method-level, module-level).</li>
 <li>Indirect interactions (e.g., service A writes to SQS, service B reads from SQS).</li>
+</ul>
+</ul>
 <li><strong>FR1.3: Interactive Filtering & Search:</strong></li>
+<ul>
 <li><strong>Spec:</strong> Users shall be able to filter the topology graph based on:</li>
+<ul>
 <li>Service/Function name, endpoint/route, cloud resource ID.</li>
 <li>Known vulnerabilities (integrated from Miggo's ADR).</li>
 <li>Sensitivity of data flowing (e.g., PII, financial data, authentication tokens).</li>
 <li>Type of communication protocol (e.g., HTTP, Kafka).</li>
 <li>Compliance zones or custom security boundaries (FR1.7).</li>
+</ul>
 <li><strong>Spec:</strong> A search bar shall allow users to quickly locate specific services, endpoints, data flows, or known vulnerabilities on the map.</li>
+</ul>
 <li><strong>FR1.4: Node & Edge Details Panel:</strong></li>
+<ul>
 <li><strong>Spec:</strong> Clicking on a node (service/function/dependency) or an edge (communication flow) shall open a detailed sidebar providing context-rich information:</li>
+<ul>
 <li><strong>Nodes:</strong> Service name, associated vulnerabilities (from Miggo's ADR, with severity), deployed version, cloud resource IDs, list of sensitive data types handled, recent security events, and average request volume/latency.</li>
 <li><strong>Edges:</strong> Communication protocol, authentication/authorization status, encryption status, associated sensitive data types, average data volume/latency, and relevant network policies.</li>
+</ul>
+</ul>
 <li><strong>FR1.5: Attack Path Visualization & Simulation:</strong></li>
+<ul>
 <li><strong>Spec:</strong> When a vulnerability (from Miggo ADR) or a sensitive data endpoint is selected, the system shall highlight all identified runtime-exploitable attack paths leading to that target from an external, untrusted entry point.</li>
 <li><strong>Spec:</strong> Users shall be able to manually construct hypothetical attack paths by selecting a starting point (e.g., a public endpoint) and a target (e.g., a sensitive database). The system will then validate if such a path exists or <em>could exist</em> at runtime and visualize it.</li>
 <li><strong>Spec:</strong> The visualized attack path should indicate the probability or criticality of exploitation based on factors like vulnerability severity, exposed endpoints, and data sensitivity.</li>
 </ul>
-
+</ul>
 <h3>4.2. Data Classification & Context</h3>
 
 <ul>
 <li><strong>FR1.6: Sensitive Data Flow Identification & Tagging:</strong></li>
+<ul>
 <li><strong>Spec:</strong> The system shall automatically detect and tag data flows carrying sensitive information (e.g., PII, financial data, authentication tokens, secrets) based on a library of pre-defined patterns (regex, keywords) and configurable user-defined rules.</li>
 <li><strong>Spec:</strong> Users shall be able to manually classify specific data fields, HTTP headers, or API routes as sensitive within the Miggo console.</li>
+</ul>
 <li><strong>FR1.7: Policy & Compliance Overlay:</strong></li>
+<ul>
 <li><strong>Spec:</strong> Users shall be able to define and visualize "security zones" or "compliance boundaries" (e.g., internal-only, PCI scope, public-facing, GDPR-relevant) on the map, associating them with specific services, data types, or network segments.</li>
 <li><strong>Spec:</strong> The system shall actively highlight and alert on policy violations, such as sensitive data flowing across unauthorized boundaries, unencrypted communication where encryption is mandated, or services communicating with restricted external endpoints.</li>
 </ul>
-
+</ul>
 <h3>4.3. Alerts & Reporting</h3>
 
 <ul>
 <li><strong>FR1.8: Attack Surface Change Detection & Alerting:</strong></li>
+<ul>
 <li><strong>Spec:</strong> The system shall continuously monitor for significant and security-relevant changes in the application's runtime attack surface (e.g., new public-facing endpoints, unauthorized new service-to-service communication, new data flows carrying sensitive data, changes in authorization logic).</li>
 <li><strong>Spec:</strong> Users shall be able to configure granular alerts (email, Slack, PagerDuty, Jira integration) for detected changes, including customizable severity levels and trigger conditions.</li>
+</ul>
 <li><strong>FR1.9: Comprehensive Attack Surface Risk Reporting:</strong></li>
+<ul>
 <li><strong>Spec:</strong> Generate detailed, exportable reports (PDF, CSV, JSON) detailing:</li>
+<ul>
 <li>Overall attack surface size and complexity (e.g., # of services, endpoints, data flows).</li>
 <li>Number and criticality of exploitable attack paths.</li>
 <li>Top 10 services/functions with the most critical exposed attack paths.</li>
@@ -699,49 +698,64 @@ h1 {
 <li>Compliance posture against defined policies (FR1.7) and identified violations.</li>
 <li>Impact of remediation efforts on reducing the attack surface.</li>
 </ul>
-
+</ul>
+</ul>
 <h3>4.4. Integration & Extensibility</h3>
 
 <ul>
 <li><strong>FR1.10: Deep Integration with Existing Miggo ADR:</strong></li>
+<ul>
 <li><strong>Spec:</strong> The Runtime DNA Mapper shall seamlessly leverage and present data from Miggo's existing ADR platform, including identified vulnerabilities, real-time blocking events, and WAF Copilot virtual patches, directly on the map.</li>
 <li><strong>Spec:</strong> Attack paths identified in the Mapper shall be directly linkable to specific vulnerabilities or security events in the Miggo ADR console for deep dive analysis.</li>
+</ul>
 <li><strong>FR1.11: Integration with External Systems:</strong></li>
+<ul>
 <li><strong>Spec:</strong> Provide robust APIs and webhooks for exporting map data, discovered attack paths, and change alerts to SIEM, SOAR, and ticketing systems (e.g., Splunk, Cortex XSOAR, Jira, ServiceNow).</li>
 <li><strong>Spec:</strong> Support importing existing architectural diagrams or service definitions (e.g., OpenAPI specs, Infrastructure-as-Code definitions like Terraform) to enrich the initial map and validate against runtime reality (Phase 2).</li>
 </ul>
-
+</ul>
 <hr>
 
 <h2>5. Non-Functional Requirements</h2>
 
 <ul>
 <li><strong>Performance:</strong></li>
+<ul>
 <li>The mapping and visualization engine must efficiently handle applications with hundreds of microservices and thousands of functions/endpoints without significant performance degradation.</li>
 <li>Graph rendering should be near real-time, with interactive elements responding within 200ms for typical operations (zoom, pan, filter).</li>
 <li>Attack path computation and highlighting for complex applications should complete within 5 seconds.</li>
 <li>Data ingestion and processing from DeepTracing™ agents must maintain low latency and high throughput.</li>
+</ul>
 <li><strong>Scalability:</strong></li>
+<ul>
 <li>The system architecture must be cloud-native and horizontally scalable to support growing application complexity, increasing data volumes from DeepTracing™, and a large number of concurrent users.</li>
 <li>Data storage for historical map data and changes must accommodate petabytes of information efficiently.</li>
+</ul>
 <li><strong>Reliability:</strong></li>
+<ul>
 <li>The mapping service should have high availability (99.9%) and be resilient to transient failures within the Miggo platform and the customer's environment.</li>
 <li>Data integrity and accuracy of the mapped runtime information are paramount.</li>
 <li>Automated data backups and disaster recovery plans are required.</li>
+</ul>
 <li><strong>Security:</strong></li>
+<ul>
 <li>All data transferred and stored by the Runtime DNA Mapper must be encrypted at rest and in transit using industry-standard protocols.</li>
 <li>Access to the map and its configuration must adhere to Miggo's existing Role-Based Access Control (RBAC) policies.</li>
 <li>The system must be designed to minimize the exposure and storage of sensitive customer application data, adhering to privacy-by-design principles.</li>
 <li>Regular security audits and penetration testing of the feature are required.</li>
+</ul>
 <li><strong>Usability:</strong></li>
+<ul>
 <li>The user interface must be intuitive, visually clear, and easy to navigate for both technical and non-technical users.</li>
 <li>Graph visualizations should be decluttered by default, with clear options for progressive disclosure of detail, ensuring that users can quickly grasp high-level insights before diving deep.</li>
 <li>Contextual help and tooltips should be available for complex features.</li>
+</ul>
 <li><strong>Maintainability:</strong></li>
+<ul>
 <li>The codebase should be well-documented, modular, and adhere to Miggo's coding standards to facilitate future enhancements and bug fixes.</li>
 <li>Automated testing should cover core functionality and edge cases.</li>
 </ul>
-
+</ul>
 <hr>
 
 <h2>6. Success Metrics</h2>
@@ -750,31 +764,32 @@ h1 {
 <ul>
 <li><strong>Reduction in Mean Time To Proactively Identify Exploitable Attack Paths (MTTPI):</strong> Measure the average time from a significant architectural change or vulnerability introduction to the <em>proactive identification</em> of an exploitable attack path by the Miggo platform <em>before</em> it is actively targeted.</li>
 </ul>
-
 <p><strong>Key Performance Indicators (KPIs):</strong></p>
 <ul>
 <li><strong>Attack Path Coverage:</strong> Percentage of critical application components/data flows actively monitored and mapped for exploitable attack paths.</li>
 <li><strong>Proactive Vulnerability Prioritization Rate:</strong> Percentage of high/critical vulnerabilities whose remediation priority was explicitly influenced and accelerated by attack path context provided by the Runtime DNA Mapper.</li>
 <li><strong>Reduction in False Positives (Runtime Exploitable):</strong> Decrease in the number of high-priority security alerts that, upon investigation with the Mapper, are determined not to be part of an <em>actual, exploitable</em> runtime path.</li>
 <li><strong>User Engagement:</strong></li>
+<ul>
 <li>Daily/Weekly Active Users (DAU/WAU) of the Runtime DNA Mapper feature.</li>
 <li>Number of unique attack paths identified/viewed/simulated per month.</li>
 <li>Number of custom policies defined and violation alerts generated.</li>
 <li>Time spent on the Runtime DNA Mapper interface.</li>
+</ul>
 <li><strong>Customer Feedback:</strong> NPS scores for the feature, direct feedback from DevSecOps and AppSec teams regarding clarity, actionability, and value.</li>
 <li><strong>Business Impact:</strong></li>
+<ul>
 <li>Increase in Average Revenue Per User (ARPU) for customers adopting this feature (if tiered pricing model).</li>
 <li>Customer retention rate for customers using this feature compared to non-users.</li>
 <li>Contribution to new customer acquisition.</li>
 </ul>
-
+</ul>
 <p><strong>Adoption Goals (First 12 months post-MVP launch):</strong></p>
 <ul>
 <li><strong>Target 30%</strong> of existing Miggo mid-market and enterprise customers to activate and actively use the Runtime DNA Mapper within 6 months of availability.</li>
 <li><strong>Achieve 50%</strong> integration rate with customer's existing ticketing/SIEM systems for attack path change alerts within 12 months.</li>
 <li><strong>Gather 80% positive sentiment</strong> in post-release customer surveys regarding the feature's value in providing proactive risk insights and reducing attack surface risk.</li>
 </ul>
-
 <hr>
 
 <h2>7. Release Plan & Phases</h2>
@@ -791,7 +806,6 @@ h1 {
 <li><strong>Basic Filtering & Search (FR1.3):</strong> Filter by service name, search by service/endpoint.</li>
 <li><strong>Core Performance & Scalability:</strong> Ensure the system scales for typical mid-market cloud-native applications (up to 100 microservices, moderate traffic).</li>
 </ul>
-
 <p><strong>Success Criteria for MVP:</strong></p>
 <ul>
 <li>Successful deployment and data ingestion for 5 pilot customers with positive data validation.</li>
@@ -799,7 +813,6 @@ h1 {
 <li>System stability and performance under pilot customer loads.</li>
 <li>Establishment of baseline MTTPI metrics.</li>
 </ul>
-
 <h3>Phase 2: Expansion & Advanced Capabilities - (Target: Q4 2024)</h3>
 
 <p><strong>Enhanced Functionality:</strong></p>
@@ -814,7 +827,6 @@ h1 {
 <li><strong>Extended Node & Edge Details (FR1.4):</strong> Include more granular details, performance metrics, and security events.</li>
 <li><strong>Basic Attack Surface Risk Reporting (FR1.9):</strong> Initial version of reports on overall attack surface size and critical paths.</li>
 </ul>
-
 <h3>Phase 3: Strategic Automation & Predictive Insights - (Target: Q2 2025 onwards)</h3>
 
 <p><strong>Future Enhancements:</strong></p>
@@ -826,7 +838,6 @@ h1 {
 <li><strong>Deep Cloud Provider Integrations:</strong> More specific mapping and context for cloud-native services (e.g., AWS Lambda functions, Azure Functions, SQS queues, GCP Cloud Pub/Sub) as first-class citizens.</li>
 <li><strong>External Architecture Reconciliation (FR1.11):</strong> Ability to import and reconcile intended architecture-as-code definitions (e.g., Terraform, CloudFormation, OpenAPI specs) with actual runtime observed by Miggo, highlighting discrepancies as potential risks.</li>
 </ul>
-
 <hr>
             </div>
         </section>
